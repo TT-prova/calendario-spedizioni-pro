@@ -121,7 +121,7 @@ const firebaseConfig = {
 
 const app = initializeApp(firebaseConfig, "calendario-montaggi");
 const db = getFirestore(app);
-const raccolta = 'montaggi_accessi_test';
+const raccolta = 'montaggi';
 const col = collection(db, raccolta);
 const auth = getAuth(app);
 const editor = new Set(["xQn7eUhPswP8zAma0yNetwqI8Nk2", "qBblaklA9ONbYLMphiiyTsuBAxo2", "Jfqjr86OJyXebTWBIMbAgHVkxyH3"]);
